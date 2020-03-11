@@ -1,4 +1,4 @@
-| ONFI-name  | TSOP47 pin |FX2LP|
+| ONFI-name  | TSOP48 pin |FX2LP|
 |:-----------:|:----------:|:--------:|
 |CE1#	|9  |PA2|
 |CE2#	|10 |PA3|
