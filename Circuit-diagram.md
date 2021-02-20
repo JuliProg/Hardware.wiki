@@ -1,3 +1,5 @@
+![JuliProg v1 schematic](https://github.com/JuliProg/Wiki/blob/master/img/Schematic_JuliProg_2021-02-20.png)
+
 | ONFI-name  | TSOP48 pin |FX2LP|
 |:-----------:|:----------:|:--------:|
 |CE1#	|9  |PA2|
